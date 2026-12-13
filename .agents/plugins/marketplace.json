@@ -1,0 +1,16 @@
+{
+  "name": "s-curve",
+  "interface": {
+    "displayName": "Experimentation Agent"
+  },
+  "plugins": [
+    {
+      "name": "experimentation",
+      "source": {
+        "source": "local",
+        "path": "./plugins/experimentation"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

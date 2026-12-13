@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "experimentation": {
+      "type": "http",
+      "url": "https://experimentation-mcp-pilot-154742125932.us-central1.run.app/mcp/"
+    }
+  }
+}

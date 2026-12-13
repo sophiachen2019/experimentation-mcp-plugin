@@ -1,0 +1,9 @@
+{
+  "name": "experimentation",
+  "version": "0.12.2",
+  "description": "Design, monitor and read out fixed-horizon or group-sequential A/B and multi-arm experiments using the Experimentation Agent Platform MCP tools.",
+  "author": {
+    "name": "S-Curve Data"
+  },
+  "skills": "./skills/"
+}

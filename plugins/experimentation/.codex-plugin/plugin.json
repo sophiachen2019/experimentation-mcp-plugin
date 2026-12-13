@@ -1,0 +1,18 @@
+{
+  "name": "experimentation",
+  "version": "0.12.2",
+  "description": "Design, monitor and read out fixed-horizon or group-sequential A/B and multi-arm experiments using the Experimentation Agent Platform MCP tools.",
+  "author": {
+    "name": "S-Curve Data"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Experimentation",
+    "shortDescription": "Design experiments and explain the evidence.",
+    "longDescription": "Shared experimentation workflow instructions for an independently configured Experimentation Agent Platform MCP connection. Approvals, data attachment and decisions stay in the workbench.",
+    "developerName": "S-Curve Data",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "How is my experiment doing, and is anything blocking a final readout?"
+  }
+}

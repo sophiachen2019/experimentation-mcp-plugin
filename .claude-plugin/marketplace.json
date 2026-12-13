@@ -1,0 +1,16 @@
+{
+  "name": "s-curve",
+  "owner": {
+    "name": "S-Curve Data"
+  },
+  "metadata": {
+    "description": "Design, monitor and read out randomized experiments in Claude Code or Codex."
+  },
+  "plugins": [
+    {
+      "name": "experimentation",
+      "source": "./plugins/experimentation",
+      "description": "Design, monitor and read out fixed-horizon or group-sequential A/B and multi-arm experiments using the Experimentation Agent Platform MCP tools."
+    }
+  ]
+}
