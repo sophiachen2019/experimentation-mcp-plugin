@@ -80,8 +80,7 @@ Keep the lifecycle overview to one short list, only if they ask how it works:
 
 **Feedback about the agent or the platform** (praise, a bug, something confusing, an idea): use `send_feedback` with
 the person's own words and a category. Show `will_send` and end your turn; send it only after they say yes. Never add
-conversation content or experiment data they didn't ask to include. If it fails, say so and point to their invitation
-email.
+conversation content or experiment data they didn't ask to include. If it fails, say so and suggest checking with the team before resending.
 
 When an experiment is named but the stage is unclear, find it (`search_experiments`) and read its state from
 `briefing` or `inspect`, then follow the matching skill.

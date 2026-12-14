@@ -1,14 +1,14 @@
-# Experimentation Agent — private pilot
+# Experimentation Agent plugin
 
-Thanks for joining the private pilot of the AI-Native Experiment Management Platform. This repository holds the
+This repository contains the
 Claude Code / Codex plugin: eight skills that guide an experiment from idea to decision, and the connection to the
-hosted pilot service, where every plan, approval, report and decision is recorded and governed.
+hosted sandbox, where every plan, approval, report and decision is recorded and governed.
 
-> **Synthetic data only.** The pilot is a sandbox. Do not upload real customer, user or business data.
+> **Synthetic data only.** Do not upload real customer, user or business data.
 
 ## Before you start
 
-Anyone can install this public plugin. [Request private MCP access](https://www.scurvedata.com/experimentation-agent/#pilot) with the Google account you’ll use to sign in. Wait for approval before connecting. Use synthetic test data only.
+Install the plugin in Claude Code or Codex, then sign in with a verified Google account. Your personal workspace opens automatically. Use synthetic test data only.
 
 ## Claude Code
 
@@ -18,7 +18,7 @@ Anyone can install this public plugin. [Request private MCP access](https://www.
 /reload-plugins
 ```
 
-Open `/mcp`, select **experimentation**, choose **Authenticate** and sign in with your invited Google account.
+Open `/mcp`, select **experimentation**, choose **Authenticate** and sign in with your Google account.
 
 ## Codex
 
@@ -61,9 +61,11 @@ email. The page keeps you signed in while the tab is open; **Sign out** forgets 
 
   | What you see | Fix |
   | --- | --- |
-  | Browser says "This account is not in the private pilot" | Sign in with the Google account you gave us, or reply to your invitation email |
+  | Google sign-in fails | Check that your Google email is verified, then reconnect the plugin |
   | `/mcp` shows experimentation as failed or needing authentication | Choose it, then **Authenticate** again |
   | The portal says the sign-in "did not start in this tab" | Open the portal from the link above (not another address for the service) and sign in again |
   | `/plugin marketplace add` fails | Check the marketplace URL and your connection to GitHub |
 
-Questions and feedback: reply to your invitation email. We read every one.
+## Send feedback
+
+Ask “Preview feedback for the Experimentation Agent team.” Review the category, sender and message, then confirm, edit or cancel.
