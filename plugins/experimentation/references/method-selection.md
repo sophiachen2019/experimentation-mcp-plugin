@@ -4,7 +4,7 @@ Use `assess_design` to assess the declared design. It computes no numbers and sa
 
 ## Metric and estimand
 
-Ask what each randomized unit contributes and what the denominator counts. A binary conversion rate has one 0/1 outcome per assigned unit. A numeric mean uses an outcome total per assigned unit. Revenue per session with user-level assignment is a general ratio of totals: its numerator and denominator vary per user. The service has no ratio estimator or ratio sizing. Never relabel it continuous, average per-user ratios, or analyze sessions independently without agreeing and validating a different question.
+Ask what each randomized unit contributes and what the denominator counts. A binary conversion rate has one 0/1 outcome per assigned unit. A numeric mean uses an outcome total per assigned unit. Revenue per session with user-level assignment is a ratio of totals: its numerator and denominator vary per user, and the service supports it via `kind: "ratio"` using delta-method variance on unit-level numerator/denominator pairs (without CUPED; sizing requires the per-unit linearized baseline SD). Never relabel a ratio of totals as a continuous mean, average per-user ratios, or analyze sessions independently.
 
 Confirm eligibility before treatment, assignment unit, analysis row unit and any shared account/team dependence. The denominator retains assigned units; selecting only exposed or converted units can change the question.
 
