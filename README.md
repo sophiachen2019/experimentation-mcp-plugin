@@ -47,15 +47,18 @@ agent shows exactly what would be recorded and records it only after you say yes
 
 ## See your experiments on the web
 
-Open **[the experiment portal](https://experimentation-mcp-pilot-154742125932.us-central1.run.app/experimentation-agent/demo/)**
-and choose **Sign in with Google**, with the same Google account. It shows the same workspace your agent uses: the
-experiment repository, monitoring and health, reports, and the steps waiting on a person. You can approve a plan,
-attach data or record a decision there instead of in the chat; either way the record carries your Google-verified
-email. The page keeps you signed in while the tab is open; **Sign out** forgets it.
+When you connect the plugin, clicking **Finish connecting and open my workspace** signs in both your coding agent and
+**[the experiment portal](https://experimentation-mcp-pilot-154742125932.us-central1.run.app/experimentation-agent/demo/)**
+at once—your browser stays signed in for 30 days. The portal shows the same workspace your agent uses: the experiment
+repository, monitoring and health, reports, and the steps waiting on a person, and refreshes automatically when you
+switch back from Claude Code or Codex. You can approve a plan, attach data or record a decision there instead of in
+chat; either way the record carries your Google-verified email. Choose **Sign out** in the portal to end your browser
+session.
 
 ## Good to know
 
 - **Your workspace is yours.** Google confirms your email at sign-in, and each person's experiments are kept apart.
+- **Sandbox retention & reset:** Sandboxes hold up to 50 experiments, and idle sandboxes expire after 30 days. Ask “Reset my sandbox workspace” anytime to clear your workspace and start fresh (confirmed in two steps).
 - **Updates:** run `/plugin marketplace update s-curve` to get new skill versions.
 - **Something wrong?**
 
@@ -63,7 +66,7 @@ email. The page keeps you signed in while the tab is open; **Sign out** forgets 
   | --- | --- |
   | Google sign-in fails | Check that your Google email is verified, then reconnect the plugin |
   | `/mcp` shows experimentation as failed or needing authentication | Choose it, then **Authenticate** again |
-  | The portal says the sign-in "did not start in this tab" | Open the portal from the link above (not another address for the service) and sign in again |
+  | The portal asks to sign in again | Open the portal link above and choose **Sign in with Google** |
   | `/plugin marketplace add` fails | Check the marketplace URL and your connection to GitHub |
 
 ## Send feedback

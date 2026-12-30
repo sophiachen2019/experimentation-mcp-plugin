@@ -41,10 +41,11 @@ When the user is new, asks what this does, or asks whether it is connected:
 2. If authentication fails, ask the user to follow the plugin README's sign-in steps for their client. In Claude Code,
    use `/mcp` to reconnect. In Codex, restart the client after sign-in or an MCP configuration change. Never ask for
    a token in chat. If the server is unreachable, say so and stop.
-3. If the result has `pilot`, open with it in plain words, a few short lines: what the pilot is, synthetic data only,
-   that their steps (approve, attach data, decide) are confirmed by them in this conversation, that a test they plan
-   themselves can be read out on simulated data from effects they choose (`pilot.own_test`), and how to send
-   feedback (`pilot.feedback`, always included). Say it once per conversation, not on later `whoami` calls.
+3. If the result has `pilot`, open with it in plain words, a few short lines: what the sandbox is, synthetic data only,
+   the link to view their workspace in the browser (`portal_url`), that their steps (approve, attach data, decide) are
+   confirmed by them in this conversation, that a test they plan themselves can be read out on simulated data from
+   effects they choose (`pilot.own_test`), and how to send feedback (`pilot.feedback`, always included). Say it once per
+   conversation, not on later `whoami` calls.
 4. Answer in a few lines: connected as whom, which workspace, how many experiments and in which states. Describe the
    approval policy with `approval_policy_meaning`, never the bare code, and keep internal field names (hashes, ids of
    policies) out of the answer.
@@ -81,6 +82,8 @@ Keep the lifecycle overview to one short list, only if they ask how it works:
 **Feedback about the agent or the platform** (praise, a bug, something confusing, an idea): use `send_feedback` with
 the person's own words and a category. Show `will_send` and end your turn; send it only after they say yes. Never add
 conversation content or experiment data they didn't ask to include. If it fails, say so and suggest checking with the team before resending.
+
+**Resetting a sandbox workspace**: if the person asks to clear or reset their personal sandbox workspace, use `reset_workspace` (two-step person-confirmed: preview first, delete only after they confirm in their own words).
 
 When an experiment is named but the stage is unclear, find it (`search_experiments`) and read its state from
 `briefing` or `inspect`, then follow the matching skill.
